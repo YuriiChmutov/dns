@@ -1,0 +1,7 @@
+ad.doubleclick.net
+ads.yahoo.com
+ads.msn.com
+adserver.adtech.de
+ad.yieldmanager.com
+ads.pubmatic.com
+ads.rubiconproject.com
